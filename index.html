@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="The official visitor guide to Bagel Island." />
+    <title>Visit Bagel Island</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Visit Bagel Island home">
+          <span class="bagel-mark" aria-hidden="true"></span>
+          <span>Bagel Island</span>
+        </a>
+        <span class="guide-pill">Official visitor guide</span>
+      </header>
+
+      <section class="hero" id="top" aria-labelledby="page-title">
+        <div class="bagel-field bagel-field-left" aria-hidden="true">
+          <span class="floating-bagel sesame"></span>
+          <span class="floating-bagel plain"></span>
+          <span class="floating-bagel sesame"></span>
+        </div>
+        <div class="bagel-field bagel-field-right" aria-hidden="true">
+          <span class="floating-bagel plain"></span>
+          <span class="floating-bagel sesame"></span>
+          <span class="floating-bagel plain"></span>
+        </div>
+          <p class="eyebrow">The official visitor’s guide</p>
+        <h1 id="page-title">Welcome to<br /><em>Bagel Island.</em></h1>
+        <p class="hero-copy">We are now welcoming everybody to join us on Bagel Island. Click the other sections to learn more.</p>
+        <div class="island-art" aria-hidden="true">
+          <span class="sun"></span>
+          <span class="cloud cloud-one"></span>
+          <span class="cloud cloud-two"></span>
+          <span class="palm palm-one">♠</span>
+          <span class="palm palm-two">♠</span>
+          <span class="island"></span>
+          <span class="wave wave-one"></span>
+          <span class="wave wave-two"></span>
+        </div>
+      </section>
+
+      <section class="explore" aria-labelledby="explore-title">
+        <div class="section-heading">
+          <p class="eyebrow">Explore the island</p>
+          <h2 id="explore-title">Choose a section</h2>
+        </div>
+
+        <div class="tab-list" role="tablist" aria-label="Bagel Island sections">
+          <button class="tab active" id="welcome-tab" type="button" role="tab" aria-selected="true" aria-controls="welcome-panel" data-panel="welcome-panel">Welcome</button>
+          <button class="tab" id="attractions-tab" type="button" role="tab" aria-selected="false" aria-controls="attractions-panel" data-panel="attractions-panel">Attractions</button>
+          <button class="tab" id="traditions-tab" type="button" role="tab" aria-selected="false" aria-controls="traditions-panel" data-panel="traditions-panel">Traditions</button>
+          <button class="tab" id="island-life-tab" type="button" role="tab" aria-selected="false" aria-controls="island-life-panel" data-panel="island-life-panel">Island Life</button>
+          <button class="tab" id="visitor-guide-tab" type="button" role="tab" aria-selected="false" aria-controls="visitor-guide-panel" data-panel="visitor-guide-panel">Visitor Guide</button>
+        </div>
+
+        <article class="content-card" id="welcome-panel" role="tabpanel" aria-labelledby="welcome-tab">
+          <span class="card-number">01</span>
+          <p class="card-label">Welcome</p>
+          <h3>Everyone is welcome on Bagel Island.</h3>
+          <p>We are now welcoming everybody to join us on Bagel Island. Explore the other sections to learn more about our attractions and traditions.</p>
+        </article>
+
+        <article class="content-card" id="attractions-panel" role="tabpanel" aria-labelledby="attractions-tab" hidden>
+          <span class="card-number">02</span>
+          <p class="card-label">Attractions</p>
+          <h3>Find a view, a beach, and a bagel.</h3>
+          <p>Visit the beach, explore beautiful mountain landscapes, or grab a bagel for the price of being kind and sharing something interesting.</p>
+        </article>
+
+        <article class="content-card" id="traditions-panel" role="tabpanel" aria-labelledby="traditions-tab" hidden>
+          <span class="card-number">03</span>
+          <p class="card-label">Traditions</p>
+          <h3>Discover the stories behind every flavor.</h3>
+          <p>Experience all kinds of bagel flavors and visit a baker to learn about the old Bagel Gods.</p>
+        </article>
+
+        <article class="content-card" id="island-life-panel" role="tabpanel" aria-labelledby="island-life-tab" hidden>
+          <span class="card-number">04</span>
+          <p class="card-label">Island Life</p>
+          <h3>Nature is never far from island life.</h3>
+          <p>Come fish at a beautiful lake island, or visit our main island, Bagel Island, to discover beautiful wildlife and a mix of plants and animals brought from every corner of the world.</p>
+        </article>
+
+        <article class="content-card" id="visitor-guide-panel" role="tabpanel" aria-labelledby="visitor-guide-tab" hidden>
+          <span class="card-number">05</span>
+          <p class="card-label">Visitor Guide</p>
+          <h3>Good fortune begins with good manners.</h3>
+          <p>Be sure to eat at least four bagels a day to make your trip full of luck and excitement. Be kind and people will treat you even better. Bring something light to tip us as much as you enjoyed your trip.</p>
+        </article>
+      </section>
+
+      <section class="postcard" aria-labelledby="postcard-title">
+        <div class="postcard-copy">
+          <p class="eyebrow">More to discover</p>
+          <h2 id="postcard-title">The island story is<br /><em>waiting for you.</em></h2>
+          <p>From bright beaches to mountain views and fresh bagels, there is always another part of Bagel Island to explore.</p>
+        </div>
+        <div class="bagel-sun" aria-hidden="true"><span></span><i></i><b></b></div>
+      </section>
+
+      <footer>Bagel Island Tourism Board <span aria-hidden="true">•</span> Welcome, visitor.</footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
